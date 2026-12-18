@@ -1,12 +1,12 @@
 # nberk.github.io
 
-Personal site for Nick Berk, deployed at [nick-berk.com](https://nick-berk.com).
+Personal site for Nick Berk, deployed at [nickberk.com](https://nickberk.com).
 
 ## Stack
 
 - **Static site generator**: Hugo 0.158.0 extended
 - **Hosting**: GitHub Pages via GitHub Actions
-- **Custom domain**: `nick-berk.com` (CNAME in `static/CNAME`)
+- **Custom domain**: `nickberk.com` (set in GitHub Pages settings). Keep both CNAME files and Hugo’s `baseURL` in sync with Pages because the production build takes its URL from GitHub.
 
 ## Project Structure
 

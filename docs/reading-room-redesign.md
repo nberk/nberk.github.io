@@ -1,6 +1,6 @@
 # The Reading Room — site redesign plan
 
-Redesign of nick-berk.com adopting the **Reading Room** identity: a well-read
+Redesign of nickberk.com adopting the **Reading Room** identity: a well-read
 person's homepage on a clean near-white page, set in a literary book serif, with
 writing given pride of place and a deep reading-lamp green for links.
 
