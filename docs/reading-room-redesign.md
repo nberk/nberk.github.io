@@ -61,7 +61,7 @@ override, no toggle.
 
 ## Out of scope (no content changes)
 - Homepage section order stays Writing → Projects → Resource Lists (already writing-first).
-- `reads.nick-berk.com` and `locallaw.nick-berk.com` are separate sites.
+- `reads.nickberk.com` and `locallaw.nickberk.com` are separate sites.
 - Post copy, front matter, and the counter.dev analytics tag are left alone.
 
 ## Build order
